@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "GhostCoder Stealth",
+  "version": "3.4.0",
+  "description": "Invisible DOM observation for technical assessments.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.hackerrank.com/*",
+    "https://*.mettl.com/*",
+    "https://*.codility.com/*",
+    "https://ais-dev-bbxydclrfsyst6iyyrrw6d-808282828956.asia-southeast1.run.app/*"
+  ],
+  "action": {
+    "default_title": "GhostCoder Console"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.hackerrank.com/*",
+        "https://*.mettl.com/*",
+        "https://*.codility.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "icons": {
+    "128": "icon.png"
+  }
+}
